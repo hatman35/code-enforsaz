@@ -323,6 +323,7 @@ Interactions: sticky section nav, tap-to-open lightbox on every picture, playabl
         <li>Young Damien: braids, about 21.</li>
         <li>Black hulk form: a few feet bigger, dreads, purple and green lightning.</li>
         <li>Black-smoke form: doesn’t listen or talk.</li>
+        <li>One of Damien’s main powers: Duplication.</li>
       </ul>
     </div>
 
@@ -359,10 +360,31 @@ Interactions: sticky section nav, tap-to-open lightbox on every picture, playabl
     <p class="kicker">08</p>
     <h2>Pick a Color</h2>
     <p class="caption">Tap a color to meet that color team. Every 3 5 member’s name is based on a color.</p>
+    <p class="caption">The color teams are Black, Yellow, Red, Blue and Green. Black is just Damien and Satrina. There are more Blues and Reds than all of the others, which is another reason one of Damien's main powers is duplication. The other colors ride solo or team up with other colors for business or creative purposes.</p>
     <div class="swatches" role="tablist" aria-label="Color teams">
       <button class="swatch" role="tab" id="tab-black" aria-controls="teamPanel" aria-selected="true" data-color="black" type="button"><span class="dot dot-black"></span><span>Black</span></button>
       <button class="swatch" role="tab" id="tab-reds" aria-controls="teamPanel" aria-selected="false" data-color="reds" type="button" tabindex="-1"><span class="dot dot-reds"></span><span>Reds</span></button>
       <button class="swatch" role="tab" id="tab-yellows" aria-controls="teamPanel" aria-selected="false" data-color="yellows" type="button" tabindex="-1"><span class="dot dot-yellows"></span><span>Yellows</span></button>
+      <button class="swatch" role="tab" id="tab-blues" aria-controls="teamPanel" aria-selected="false" data-color="blues" type="button" tabindex="-1"><span class="dot dot-blues"></span><span>Blues</span></button>
+      <button class="swatch" role="tab" id="tab-greens" aria-controls="teamPanel" aria-selected="false" data-color="greens" type="button" tabindex="-1"><span class="dot dot-greens"></span><span>Greens</span></button>
+      <button class="swatch" role="tab" id="tab-silver" aria-controls="teamPanel" aria-selected="false" data-color="silver" type="button" tabindex="-1"><span class="dot dot-silver"></span><span>Silver</span></button>
+      <button class="swatch" role="tab" id="tab-copper" aria-controls="teamPanel" aria-selected="false" data-color="copper" type="button" tabindex="-1"><span class="dot dot-copper"></span><span>Copper</span></button>
+      <button class="swatch" role="tab" id="tab-purples" aria-controls="teamPanel" aria-selected="false" data-color="purples" type="button" tabindex="-1"><span class="dot dot-purples"></span><span>Purples</span></button>
+      <button class="swatch" role="tab" id="tab-pink" aria-controls="teamPanel" aria-selected="false" data-color="pink" type="button" tabindex="-1"><span class="dot dot-pink"></span><span>Pink</span></button>
+      <button class="swatch" role="tab" id="tab-white" aria-controls="teamPanel" aria-selected="false" data-color="white" type="button" tabindex="-1"><span class="dot dot-white"></span><span>White</span></button>
+      <div class="swatch-group" role="group" aria-label="Two-tone members">
+        <p class="swatch-group-label">Two-tone members</p>
+        <div class="swatches swatches-group">
+          <button class="swatch" role="tab" id="tab-black-red" aria-controls="teamPanel" aria-selected="false" data-color="black-red" type="button" tabindex="-1"><span class="dot dot-black-red"></span><span>Black and Red</span></button>
+          <button class="swatch" role="tab" id="tab-black-blue" aria-controls="teamPanel" aria-selected="false" data-color="black-blue" type="button" tabindex="-1"><span class="dot dot-black-blue"></span><span>Black and Blue</span></button>
+          <button class="swatch" role="tab" id="tab-black-white" aria-controls="teamPanel" aria-selected="false" data-color="black-white" type="button" tabindex="-1"><span class="dot dot-black-white"></span><span>Black and White</span></button>
+          <button class="swatch" role="tab" id="tab-black-yellow" aria-controls="teamPanel" aria-selected="false" data-color="black-yellow" type="button" tabindex="-1"><span class="dot dot-black-yellow"></span><span>Black and Yellow</span></button>
+          <button class="swatch" role="tab" id="tab-black-gold" aria-controls="teamPanel" aria-selected="false" data-color="black-gold" type="button" tabindex="-1"><span class="dot dot-black-gold"></span><span>Black and Gold</span></button>
+        </div>
+        <p class="caption">Black controls the black portion of their colors.</p>
+      </div>
+      <button class="swatch" role="tab" id="tab-rainbow-glow-kitty" aria-controls="teamPanel" aria-selected="false" data-color="rainbow-glow-kitty" type="button" tabindex="-1"><span class="dot dot-rainbow"></span><span>Rainbow Glow Kitty</span></button>
+      <button class="swatch" role="tab" id="tab-rainbow" aria-controls="teamPanel" aria-selected="false" data-color="rainbow" type="button" tabindex="-1"><span class="dot dot-rainbow"></span><span>Rainbow</span></button>
     </div>
     <div class="team-panel" id="teamPanel" role="tabpanel" aria-labelledby="tab-black" data-team="black">
       <div class="team-head"><span class="team-dot" id="teamDot" aria-hidden="true"></span><h3 id="teamName">The Black Team · 2 members: Black &amp; Queen Satrina</h3></div>
@@ -375,12 +397,6 @@ Interactions: sticky section nav, tap-to-open lightbox on every picture, playabl
         <p>Because she picked Black, Damien instantly made her a Queen, breaking his own rule against skipping ranks without effort.</p>
         <p>Only this Damien—Black (Black the Hatman)—comes from Dimension 3 5.</p>
         <p>Backstory · Strictly Damien’s POV: Stephanie is 3 years older than Damien (and Satrina is a year older than Stephanie). As a kid, Damien and Stephanie broke up for a week—and instead of going back to her, Damien dated Satrina because she looked like Stephanie and reminded him of her. At the time he thought he was doing something big, though looking back he realizes he was making his future worse. It’s a true event told strictly from Damien’s POV, and out of respect for the Kiss and Tell Code, he may or may not explore it further.</p>
-      </div>
-      <div class="pics pics-2" id="teamPics">
-        <figure class="pic"><button class="zoom" type="button" data-full="assets/core-players.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/core-players.jpg" alt="Older Damien in knight armor, Younger Damien, Older Stephanie, Destinee with her necklace, and the dual-form composite." width="3037" height="1248"></button><figcaption>Core players &amp; visual references: Older Damien, Younger Damien, Older Stephanie, Destinee with the glowing diamond “3 5” padlock-and-key necklace, and the dual-form composite of Older Damien &amp; Older Stephanie layered with Yella’s yellow armored form.</figcaption></figure>
-        <figure class="pic"><button class="zoom" type="button" data-full="assets/squad-lineup.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/squad-lineup.jpg" alt="The full 3 5 squad lineup in black Ghostbusters gear." width="1500" height="844"></button><figcaption>The full 3 5 squad lineup. Left to right: Brad, Destinee, Older Damien, Present Damien, Ja’Damien, Kim, Pookie, Younger Damien, and Kev.</figcaption></figure>
-        <figure class="pic"><button class="zoom" type="button" data-full="assets/martin-gas-station.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/martin-gas-station.jpg" alt="The Martin Gas Station first meeting with Satrina, Stephanie, one of her twin little sisters, Kid Damien and their mom Angela." width="730" height="1000"></button><figcaption>Martin Gas Station first meeting: Satrina (left—dark curly hair, white uniform shirt, black tie and skirt), Stephanie (center back—voluminous reddish-brown afro, white uniform shirt, black tie), one of Stephanie’s twin little sisters (center front—white uniform shirt, black tie and skirt), Kid Damien (front right—age 13, black/green/red/yellow colorblock zip-up tracksuit and black sneakers), and their mom Angela (back right—silver-grey hair, round glasses, cream blouse, black skirt, holding a grocery bag with a black glove).</figcaption></figure>
-        <figure class="pic"><button class="zoom" type="button" data-full="assets/watches.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/watches.jpg" alt="The B.T.H.M watch feeds, Kim's biometric scan, and the glowing 3 5 watch face." width="1902" height="1238"></button><figcaption>Elite 3 5 watches. Left: B.T.H.M (Black the Hatman) watch projecting Unlimited access, Queen’s orb, Earth 3 5, and Dimension 3 5 feeds. Center: Kim scan: Heart Rate 72 BPM, Body Temp 98.6°F, Neural Sync 100%, Energy Optimal, Vital Signs Stable. Right: Glowing 3 5 watch face firing up with a bright blue activation beam.</figcaption></figure>
       </div>
     </div>
     <p class="team-alt-link" id="teamAltLink"><a class="btn" href="#alt-modes">Black’s Alt Modes ↓</a></p>
@@ -459,32 +475,35 @@ Interactions: sticky section nav, tap-to-open lightbox on every picture, playabl
       <article class="episode alt-mode">
         <p class="ep-num">Alt Mode 08</p>
         <h3>3 5 Man — Transformation 2</h3>
-        <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-alt-35-man-transformation-2.jpg" aria-label="3 5 Man — Transformation 2 preview." style="aspect-ratio:784/1168"><source src="video/alt-35-man-transformation-2.mp4" type="video/mp4"></video></div>
+        <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-alt-35-man-transformation-3.jpg" aria-label="3 5 Man — Transformation 2 preview." style="aspect-ratio:464/688"><source src="video/alt-35-man-transformation-3.mp4" type="video/mp4"></video></div>
       </article>
       <article class="episode alt-mode">
         <p class="ep-num">Alt Mode 09</p>
         <h3>3 5 Man — Transformation 3</h3>
-        <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-alt-35-man-transformation-3.jpg" aria-label="3 5 Man — Transformation 3 preview." style="aspect-ratio:464/688"><source src="video/alt-35-man-transformation-3.mp4" type="video/mp4"></video></div>
+        <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-alt-35-man-transformation-4.jpg" aria-label="3 5 Man — Transformation 3 preview." style="aspect-ratio:784/1168"><source src="video/alt-35-man-transformation-4.mp4" type="video/mp4"></video></div>
       </article>
       <article class="episode alt-mode">
         <p class="ep-num">Alt Mode 10</p>
         <h3>3 5 Man — Transformation 4</h3>
-        <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-alt-35-man-transformation-4.jpg" aria-label="3 5 Man — Transformation 4 preview." style="aspect-ratio:784/1168"><source src="video/alt-35-man-transformation-4.mp4" type="video/mp4"></video></div>
+        <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-alt-35-man-transformation-5.jpg" aria-label="3 5 Man — Transformation 4 preview." style="aspect-ratio:784/1168"><source src="video/alt-35-man-transformation-5.mp4" type="video/mp4"></video></div>
       </article>
       <article class="episode alt-mode">
         <p class="ep-num">Alt Mode 11</p>
         <h3>3 5 Man — Transformation 5</h3>
-        <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-alt-35-man-transformation-5.jpg" aria-label="3 5 Man — Transformation 5 preview." style="aspect-ratio:784/1168"><source src="video/alt-35-man-transformation-5.mp4" type="video/mp4"></video></div>
+        <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-alt-35-man-transformation-6.jpg" aria-label="3 5 Man — Transformation 5 preview." style="aspect-ratio:464/688"><source src="video/alt-35-man-transformation-6.mp4" type="video/mp4"></video></div>
       </article>
       <article class="episode alt-mode">
         <p class="ep-num">Alt Mode 12</p>
-        <h3>3 5 Man — Transformation 6</h3>
-        <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-alt-35-man-transformation-6.jpg" aria-label="3 5 Man — Transformation 6 preview." style="aspect-ratio:464/688"><source src="video/alt-35-man-transformation-6.mp4" type="video/mp4"></video></div>
-      </article>
-      <article class="episode alt-mode">
-        <p class="ep-num">Alt Mode 13</p>
         <h3>3 5 Man with the other colors</h3>
         <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-alt-35-man-with-other-colors.jpg" aria-label="3 5 Man with the other colors preview." style="aspect-ratio:1280/720"><source src="video/alt-35-man-with-other-colors.mp4" type="video/mp4"></video></div>
+        <p class="ep-detail">This one is important because it shows my height as he grew 😂 next to the other colors.</p>
+      </article>
+      <article class="episode alt-mode" id="decepticon-mode">
+        <p class="ep-num">Alt Mode 13</p>
+        <h3>Decepticon Mode</h3>
+        <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-decepticon-mode.jpg" aria-label="Decepticon Mode preview." style="aspect-ratio:784/1168"><source src="video/alt-35-man-transformation-2.mp4" type="video/mp4"></video></div>
+        <p class="ep-detail">Created when going back in time erased Stephanie's stalker. Since Black created the situation, the Decepticon is the bad version of him, just like Black Hulk. When he openly switches to Decepticon mode, he's ready to destroy something, tear something up, eliminate or erase. His skateboard is part of him.</p>
+        <figure class="pic pic-portrait"><button class="zoom" type="button" data-full="assets/poster-decepticon-mode.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/poster-decepticon-mode.jpg" alt="Decepticon Mode with the stylized 3 5 chest emblem, a Decepticon symbol belt buckle, and his skateboard." width="784" height="1168"></button><figcaption>Decepticon Mode. His skateboard is part of him.</figcaption></figure>
       </article>
     </div>
   </div>
@@ -611,24 +630,7 @@ Interactions: sticky section nav, tap-to-open lightbox on every picture, playabl
     <h2>Gallery</h2>
     <p class="caption">Tap any picture to open it full size. New photos Damien sends get added here.</p>
     <div class="pics gallery">
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/dimension-35-world.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/dimension-35-world.jpg" alt="Dimension 3 5: an obsidian-black world ringed by electric-blue cracks, surrounded by glowing dimensions." width="1280" height="720"></button><figcaption>Dimension 3 5: the obsidian-black 3 5 world ringed by electric-blue cracks and glowing blue, purple, and green energy trails linking neighboring dimensions.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/bedroom-blue-orbs.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/bedroom-blue-orbs.jpg" alt="Two floating glowing blue dimensional orbs in a dark bedroom." width="604" height="724"></button><figcaption>Two floating glowing blue dimensional orbs hovering in a dark bedroom.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/martin-gas-station.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/martin-gas-station.jpg" alt="The Martin Gas Station first meeting with Satrina, Stephanie, one of her twin little sisters, Kid Damien and their mom Angela." width="730" height="1000"></button><figcaption>Martin Gas Station first meeting: Satrina (left—dark curly hair, white uniform shirt, black tie and skirt), Stephanie (center back—voluminous reddish-brown afro, white uniform shirt, black tie), one of Stephanie’s twin little sisters (center front—white uniform shirt, black tie and skirt), Kid Damien (front right—age 13, black/green/red/yellow colorblock zip-up tracksuit and black sneakers), and their mom Angela (back right—silver-grey hair, round glasses, cream blouse, black skirt, holding a grocery bag with a black glove).</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/book-of-codes.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/book-of-codes.jpg" alt="The Book of Codes open on a table with two glowing blue orbs rising from its pages." width="625" height="1000"></button><figcaption>The Book of Codes: two glowing blue orbs rising from the open pages—the left carrying the 3 5 emblem, and the right orbiting Ghostbusters, Transformers, Back to the Future, Marvel, DC, and He-Man around the 5.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/dollar-tree-destinee.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/dollar-tree-destinee.jpg" alt="Destinee inside Dollar Tree beneath an open starry cosmic ceiling." width="749" height="1000"></button><figcaption>Destinee inside Dollar Tree beneath an open starry cosmic ceiling as the paradox tears into the aisle.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/rides.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/rides.jpg" alt="The hovering black DeLorean and the black Ecto-1 Ghostbusters car." width="1000" height="856"></button><figcaption>The black Ecto-1 / DeLorean time machine. Left: descending through heavy rain as the hovering black DeLorean with electric-blue trim. Right: transformed mid-landing into the black Ecto-1 Ghostbusters car with roof gear and lights.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/35-train.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/35-train.jpg" alt="The black 3 5 Train crossing tracks above golden sunset clouds between floating rock spires." width="462" height="688"></button><figcaption>The sleek black 3 5 Train crossing stone and glowing rail tracks above golden sunset clouds between floating jagged rock spires.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/watches.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/watches.jpg" alt="The B.T.H.M watch feeds, Kim's biometric scan, and the glowing 3 5 watch face." width="1902" height="1238"></button><figcaption>Elite 3 5 watches. Left: B.T.H.M (Black the Hatman) watch projecting Unlimited access, Queen’s orb, Earth 3 5, and Dimension 3 5 feeds. Center: Kim scan: Heart Rate 72 BPM, Body Temp 98.6°F, Neural Sync 100%, Energy Optimal, Vital Signs Stable. Right: Glowing 3 5 watch face firing up with a bright blue activation beam.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/stephanie-orb.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/stephanie-orb.jpg" alt="Stephanie inside her glowing blue orb, operating holographic controls." width="563" height="1000"></button><figcaption>Stephanie inside her glowing translucent blue orb in a sleek silver jumpsuit, operating twin holographic control interfaces through shattered prismatic crystal dimensions, swirling magenta and teal galaxies, and a ringed planet.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/core-players.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/core-players.jpg" alt="Older Damien in knight armor, Younger Damien, Older Stephanie, Destinee with her necklace, and the dual-form composite." width="3037" height="1248"></button><figcaption>Core players &amp; visual references: Older Damien, Younger Damien, Older Stephanie, Destinee with the glowing diamond “3 5” padlock-and-key necklace, and the dual-form composite of Older Damien &amp; Older Stephanie layered with Yella’s yellow armored form.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/squad-lineup.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/squad-lineup.jpg" alt="The full 3 5 squad lineup in black Ghostbusters gear." width="1500" height="844"></button><figcaption>The full 3 5 squad lineup. Left to right: Brad, Destinee, Older Damien, Present Damien, Ja’Damien, Kim, Pookie, Younger Damien, and Kev.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/tyme-muney.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/tyme-muney.jpg" alt="Tyme and Muney separated, and their merged towering ghost form." width="1328" height="1852"></button><figcaption>Villains &amp; monsters: Tyme and Muney, separated form (top) and merged form (bottom).</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/pookie-vs-gravelock.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/pookie-vs-gravelock.jpg" alt="Pookie facing Gravelock." width="1000" height="563"></button><figcaption>Pookie facing Gravelock as purple smoke and green lightning erupt around his keyhole chest lock.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/color-room.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/color-room.jpg" alt="The Color Room siren, fly-in and landing, the 3 Damiens, the Special Missions lineup and the proton pack mount." width="2632" height="3784"></button><figcaption>Newest visual references: the Color Room siren activation, mid fly-in and hero landing; the 3 Damiens in black Ghostbusters gear; the Special Missions lineup; and the exact vertical right-shoulder wand dock &amp; arched black corrugated hose reference.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/older-damien-armor-full.png" aria-label="Open picture full size"><img loading="lazy" src="assets/older-damien-armor-full.png" alt="Older Damien standing in full black knight armor with the silver 3 5 chest emblem and the BLACK THE HAT cap." width="720" height="1280"></button><figcaption>Older Damien in full black 3 5 knight armor, with the silver jagged 3 5 chest emblem and the “BLACK THE HAT” cap.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/gravelock-snatch.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/gravelock-snatch.jpg" alt="Damien at the wheel of the car as Gravelock’s clawed hands reach for a woman in the passenger seat." width="1280" height="720"></button><figcaption>From the episodes: Damien at the wheel as Gravelock’s clawed hands close in inside the car, purple lightning and green energy crackling around his stone head and glowing keyhole lock.</figcaption></figure>
-      <figure class="pic"><button class="zoom" type="button" data-full="assets/emblem.png" aria-label="Open picture full size"><img loading="lazy" src="assets/emblem.png" alt="The silver 3 5 emblem." width="700" height="578"></button><figcaption>The 3 5 emblem.</figcaption></figure>
-    </div>
+</div>
   </div>
 </section>
 
@@ -661,6 +663,9 @@ Interactions: sticky section nav, tap-to-open lightbox on every picture, playabl
       <div><dt>Added</dt><dd>Dec 28, 2026 — The Keeper backstory added</dd></div>
       <div><dt>Added</dt><dd>Dec 28, 2026 — Alt Modes library: 3 5 Man transitions, transformations, and 3 5 Man with the other colors added</dd></div>
       <div><dt>Added</dt><dd>Dec 28, 2026 — Kid Stephanie library added</dd></div>
+      <div><dt>Added</dt><dd>Dec 28, 2026 — Decepticon Mode added to Black’s Alt Modes. Created when going back in time erased Stephanie's stalker. Since Black created the situation, the Decepticon is the bad version of him, just like Black Hulk. When he openly switches to Decepticon mode, he's ready to destroy something, tear something up, eliminate or erase. His skateboard is part of him.</dd></div>
+      <div><dt>Added</dt><dd>Dec 28, 2026 — Pick a Color: Blues and Greens added. The color teams are Black, Yellow, Red, Blue and Green. Black is just Damien and Satrina. There are more Blues and Reds than all of the others, which is another reason one of Damien's main powers is duplication. The other colors ride solo or team up with other colors for business or creative purposes. Duplication added as one of Damien’s main powers.</dd></div>
+      <div><dt>Added</dt><dd>Dec 28, 2026 — Full color roster added. Team leaders: Silver and Copper, my team leaders regardless of Copper being a Decepticon. Reds: Red, Redd, Infa Red, Red Sessboy, Lady Red, and a Red and Blue. Blues: Blue (male), Blue (female), Blue Clear Water, Blue Ciroc, Blue Remy, Blue Hennessy. Blue Clear Water is the newly added third Queen of 3 5 and, in real life, the mother of Damien's son Ja'Damien the Arctic Soldier. Greens: Green (male), Green (female), Green Grizzle, and Kim. Kim is a cousin of Stephanie and Purple Cola. Purples (4): Purple Cola (Stephanie's other cousin), Purple Hennessy, Purple Lightning, Purple Tequila. Pink: Pink. White: White. Two-tone members grouped together: Black and Red, Black and Blue, Black and White, Black and Yellow, and Black and Gold. Black controls the black portion of their colors. Rainbow Glow Kitty. Rainbow. The Black team stays just Damien and Satrina.</dd></div>
       <div><dt>Next versions</dt><dd>New details from Damien get added in later versions.</dd></div>
     </dl>
   </div>
@@ -831,6 +836,23 @@ tr:last-child td{border-bottom:0}
 .swatch:focus-visible{outline:3px solid var(--blue2);outline-offset:3px}
 .dot{width:34px;height:34px;border-radius:50%;display:inline-block;border:2px solid rgba(255,255,255,.55);box-shadow:inset 0 0 10px rgba(255,255,255,.15)}
 .dot-black{background:radial-gradient(circle at 35% 30%,#3a3f4d,#050505 70%)}
+.dot-blues{background:radial-gradient(circle at 35% 30%,#6db3ff,#1450c8 70%)}
+.dot-greens{background:radial-gradient(circle at 35% 30%,#7dff9a,#128a3a 70%)}
+.dot-silver{background:radial-gradient(circle at 35% 30%,#ffffff,#9aa3ad 70%)}
+.dot-copper{background:radial-gradient(circle at 35% 30%,#f0b080,#a85a32 70%)}
+.dot-purples{background:radial-gradient(circle at 35% 30%,#d7a6ff,#6a22b8 70%)}
+.dot-pink{background:radial-gradient(circle at 35% 30%,#ffb6d9,#e04890 70%)}
+.dot-white{background:radial-gradient(circle at 35% 30%,#ffffff,#d0d4da 70%);border:1px solid #bbb}
+.dot-black-red{background:linear-gradient(90deg,#111 50%,#d21f2a 50%)}
+.dot-black-blue{background:linear-gradient(90deg,#111 50%,#1f62d2 50%)}
+.dot-black-white{background:linear-gradient(90deg,#111 50%,#f4f4f4 50%)}
+.dot-black-yellow{background:linear-gradient(90deg,#111 50%,#f0c400 50%)}
+.dot-black-gold{background:linear-gradient(90deg,#111 50%,#d4af37 50%)}
+.dot-rainbow{background:conic-gradient(#e23b3b,#f0a020,#f0e020,#3cb44b,#2f7de1,#7a3cc8,#e23b3b)}
+.swatch-group{flex:1 0 100%;border:1px solid var(--line);border-radius:18px;padding:12px 14px 4px;margin-top:4px}
+.swatch-group-label{margin:0 0 8px;font-weight:800;letter-spacing:.04em}
+.swatches-group{margin:8px 0}
+
 .dot-reds{background:radial-gradient(circle at 35% 30%,#ff6b70,#b3121b 70%)}
 .dot-yellows{background:radial-gradient(circle at 35% 30%,#fff08a,#e0ad00 70%)}
 .team-panel{padding:22px 16px;border-radius:20px;background:var(--panel2);border:1px solid var(--line);transition:box-shadow .3s ease,border-color .3s ease}
@@ -959,7 +981,13 @@ body.lb-open{overflow:hidden}
     reds: {
       teamName: "Reds & Yellows: Stephanie’s 2 roles in 1 person",
       members: [
-        { name: "Stephanie (Red / Yella)", detail: "Red: rude, confident, self-centered. First female holding two roles as one person; real-world form, Older Stephanie (cream shirt, black skirt, gloves, studded yellow tiger-face purse), and glossy yellow armored “3 5” form (brown wavy hair & lightning-charged blonde pigtails). Shifts into a yellow tiger or tigress (human-like with tail/fur, or tiger face with mini skirt). She has long wavy brown hair, and is also a life-size yellow action figure with yellow hair and the 3 5 symbol on the chest. Her watch can change her looks. Her 3 5 birthmark on her lower back glows when she’s agitated." }
+        { name: "Stephanie (Red / Yella)", detail: "Red: rude, confident, self-centered. First female holding two roles as one person; real-world form, Older Stephanie (cream shirt, black skirt, gloves, studded yellow tiger-face purse), and glossy yellow armored “3 5” form (brown wavy hair & lightning-charged blonde pigtails). Shifts into a yellow tiger or tigress (human-like with tail/fur, or tiger face with mini skirt). She has long wavy brown hair, and is also a life-size yellow action figure with yellow hair and the 3 5 symbol on the chest. Her watch can change her looks. Her 3 5 birthmark on her lower back glows when she’s agitated." },
+        { name: "Red", detail: "" },
+        { name: "Redd", detail: "" },
+        { name: "Infa Red", detail: "" },
+        { name: "Red Sessboy", detail: "" },
+        { name: "Lady Red", detail: "" },
+        { name: "Red and Blue", detail: "" }
       ],
       lore: [
         "Damien was upset she didn’t pick Black—she chose Yellow (and also turns Red), from Damien’s nicknames reflecting those tones (“yellowbone” / “redbone”).",
@@ -979,6 +1007,113 @@ body.lb-open{overflow:hidden}
         "Every 3 5 member’s name is based on a color."
       ],
       pics: ["stephanie-orb", "core-players", "martin-gas-station"]
+    },
+    blues: {
+      teamName: "Blues",
+      members: [
+        { name: "Blue (male)", detail: "" },
+        { name: "Blue (female)", detail: "" },
+        { name: "Blue Clear Water", detail: "Blue Clear Water is the newly added third Queen of 3 5 and, in real life, the mother of Damien's son Ja'Damien the Arctic Soldier." },
+        { name: "Blue Ciroc", detail: "" },
+        { name: "Blue Remy", detail: "" },
+        { name: "Blue Hennessy", detail: "" }
+      ],
+      lore: [],
+      pics: []
+    },
+    greens: {
+      teamName: "Greens",
+      members: [
+        { name: "Green (male)", detail: "" },
+        { name: "Green (female)", detail: "" },
+        { name: "Green Grizzle", detail: "" },
+        { name: "Kim", detail: "Kim is a cousin of Stephanie and Purple Cola." }
+      ],
+      lore: [],
+      pics: []
+    },
+    silver: {
+      teamName: "Team leaders: Silver and Copper",
+      members: [
+        { name: "Silver", detail: "my team leaders regardless of Copper being a Decepticon." },
+        { name: "Copper", detail: "my team leaders regardless of Copper being a Decepticon." }
+      ],
+      lore: [],
+      pics: []
+    },
+    copper: {
+      teamName: "Team leaders: Silver and Copper",
+      members: [
+        { name: "Silver", detail: "my team leaders regardless of Copper being a Decepticon." },
+        { name: "Copper", detail: "my team leaders regardless of Copper being a Decepticon." }
+      ],
+      lore: [],
+      pics: []
+    },
+    purples: {
+      teamName: "Purples (4)",
+      members: [
+        { name: "Purple Cola", detail: "Stephanie's other cousin." },
+        { name: "Purple Hennessy", detail: "" },
+        { name: "Purple Lightning", detail: "" },
+        { name: "Purple Tequila", detail: "" }
+      ],
+      lore: [],
+      pics: []
+    },
+    pink: {
+      teamName: "Pink",
+      members: [ { name: "Pink", detail: "" } ],
+      lore: [],
+      pics: []
+    },
+    white: {
+      teamName: "White",
+      members: [ { name: "White", detail: "" } ],
+      lore: [],
+      pics: []
+    },
+    "black-red": {
+      teamName: "Black and Red",
+      members: [ { name: "Black and Red", detail: "" } ],
+      lore: ["Black controls the black portion of their colors."],
+      pics: []
+    },
+    "black-blue": {
+      teamName: "Black and Blue",
+      members: [ { name: "Black and Blue", detail: "" } ],
+      lore: ["Black controls the black portion of their colors."],
+      pics: []
+    },
+    "black-white": {
+      teamName: "Black and White",
+      members: [ { name: "Black and White", detail: "" } ],
+      lore: ["Black controls the black portion of their colors."],
+      pics: []
+    },
+    "black-yellow": {
+      teamName: "Black and Yellow",
+      members: [ { name: "Black and Yellow", detail: "" } ],
+      lore: ["Black controls the black portion of their colors."],
+      pics: []
+    },
+    "black-gold": {
+      teamName: "Black and Gold",
+      members: [ { name: "Black and Gold", detail: "" } ],
+      lore: ["Black controls the black portion of their colors."],
+      pics: []
+    },
+    "rainbow-glow-kitty": {
+      teamName: "Rainbow Glow Kitty",
+      members: [ { name: "Rainbow Glow Kitty", detail: "" } ],
+      lore: [],
+      pics: []
+    },
+    rainbow: {
+      teamName: "Rainbow",
+      members: [ { name: "Rainbow", detail: "" } ],
+      lore: [],
+      pics: []
     }
   };
 
@@ -1003,15 +1138,16 @@ body.lb-open{overflow:hidden}
     t.members.forEach(function (m) {
       var a = el("article", "member" + (key === "black" ? "" : " member-ry"));
       a.appendChild(el("h4", null, m.name));
-      a.appendChild(el("p", null, m.detail));
+      if (m.detail) a.appendChild(el("p", null, m.detail));
       mem.appendChild(a);
     });
     var lore = document.getElementById("teamLore");
     lore.innerHTML = "";
     t.lore.forEach(function (l) { lore.appendChild(el("p", null, l)); });
     var pics = document.getElementById("teamPics");
+    if (pics) {
     pics.innerHTML = "";
-    t.pics.forEach(function (k) {
+    (t.pics || []).forEach(function (k) {
       var p = PICS[k];
       var fig = el("figure", "pic");
       var btn = el("button", "zoom");
@@ -1025,6 +1161,7 @@ body.lb-open{overflow:hidden}
       fig.appendChild(el("figcaption", null, p.caption));
       pics.appendChild(fig);
     });
+    }
     var altLink = document.getElementById("teamAltLink");
     if (altLink) altLink.hidden = (key !== "black");
     var kidLink = document.getElementById("teamKidStephanieLink");
