@@ -21,7 +21,8 @@
     { name: "Facebook", label: "Follow Kimberly Armstrong", note: "Female Green", url: "https://www.facebook.com/share/1MmDLqAqqK/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Brad Looberman", note: "White · The White Knight", url: "https://www.facebook.com/share/1CLAsQDASm/?mibextid=wwXIfr" },
     { name: "TikTok", label: "3 5 Ent on TikTok", url: "https://www.tiktok.com/@3.5.ent" },
-    { name: "TikTok", label: "Black the Hatman on TikTok Pro", url: "https://pro.tiktok.com/t/ZP9mkroRKh489-CmZMw/" }
+    { name: "TikTok", label: "Black the Hatman on TikTok Pro", url: "https://pro.tiktok.com/t/ZP9mkroRKh489-CmZMw/" },
+    { name: "YouTube", label: "Black the Hatman on YouTube", url: "https://www.youtube.com/@blackthehatman35" }
   ];
 
   var API = "https://abacus.jasoncameron.dev/";
