@@ -18,7 +18,8 @@
     { name: "Facebook", label: "Follow Stephanie Taylor Stuckey", url: "https://www.facebook.com/share/1ESDaLwA7j/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Dee Stuckey", url: "https://www.facebook.com/share/1MKrkqSRQy/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Kev Stone", note: "Silver", url: "https://www.facebook.com/share/19FJ45tJXZ/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow Kimberly Armstrong", note: "Female Green", url: "https://www.facebook.com/share/1MmDLqAqqK/?mibextid=wwXIfr" }
+    { name: "Facebook", label: "Follow Kimberly Armstrong", note: "Female Green", url: "https://www.facebook.com/share/1MmDLqAqqK/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow Brad Looberman", note: "White Knight", url: "https://www.facebook.com/share/1CLAsQDASm/?mibextid=wwXIfr" }
   ];
 
   var API = "https://abacus.jasoncameron.dev/";
