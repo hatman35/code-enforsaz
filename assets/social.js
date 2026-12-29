@@ -20,7 +20,8 @@
     { name: "Facebook", label: "Follow Kev Stone", note: "Silver", url: "https://www.facebook.com/share/19FJ45tJXZ/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Kimberly Armstrong", note: "Female Green", url: "https://www.facebook.com/share/1MmDLqAqqK/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Brad Looberman", note: "White · The White Knight", url: "https://www.facebook.com/share/1CLAsQDASm/?mibextid=wwXIfr" },
-    { name: "TikTok", label: "3 5 Ent on TikTok", url: "https://www.tiktok.com/@3.5.ent" }
+    { name: "TikTok", label: "3 5 Ent on TikTok", url: "https://www.tiktok.com/@3.5.ent" },
+    { name: "TikTok", label: "Black the Hatman on TikTok", url: "https://www.tiktok.com/@black.the.hatman" }
   ];
 
   var API = "https://abacus.jasoncameron.dev/";
