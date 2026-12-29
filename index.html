@@ -908,6 +908,8 @@ tr:last-child td{border-bottom:0}
 .alt-mode .video-frame{max-width:400px;margin:0 auto}
 .alt-mode .video-frame video{height:auto;background:#000}
 .team-alt-link{margin:18px 0 0}
+.figure-link{margin:10px 0 0}
+.figure-link .btn{font-size:14px;padding:7px 12px}
 .team-alt-link[hidden]{display:none}
 .next-up{padding:20px;border-radius:var(--radius);border:1px dashed rgba(61,255,168,.5);background:rgba(61,255,168,.05)}
 
@@ -1167,7 +1169,7 @@ body.lb-open{overflow:hidden}
     reds: [
       { name: "Stephanie, aka Queen Pookie aka Queen Yella", note: "Head of the Reds and the Yellows.", pic: "f29", alts: [], head: true },
       { name: "Red Carolyn", note: "", pic: "f11", alts: [] },
-      { name: "Destinee", note: "", pic: "destinee", alts: [] },
+      { name: "Destinee", note: "", pic: "destinee", alts: [], link: { href: "https://www.facebook.com/share/1FsyydRBBG/?mibextid=wwXIfr", label: "Destinee on Facebook" } },
       { name: "Red and Blue", note: "", pic: "f28", alts: ["f30"] }
     ],
     blues: [
@@ -1248,6 +1250,12 @@ body.lb-open{overflow:hidden}
       card.appendChild(el("h4", null, m.name));
       if (m.note) card.appendChild(el("p", "figure-note", m.note));
       if (m.memory) card.appendChild(el("p", "figure-memory", m.memory));
+      if (m.link) {
+        var lp = el("p", "figure-link");
+        var a = el("a", "btn", m.link.label);
+        a.href = m.link.href; a.target = "_blank"; a.rel = "noopener";
+        lp.appendChild(a); card.appendChild(lp);
+      }
       if (m.alts && m.alts.length) {
         var alts = el("div", "figure-alts");
         m.alts.forEach(function (id, i) {
