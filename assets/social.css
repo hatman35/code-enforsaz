@@ -31,8 +31,14 @@ button.ce-social-like[aria-disabled="true"]{cursor:default}
   .ce-social:has(.ce-social-visits[hidden]) .ce-social-like{grid-column:1/-1}
 }
 @media (max-width:719px){
-  .ce-social-row{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:stretch}
+  .ce-social-row{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
 }
-@media (max-width:359px){
+@media (max-width:419px){
   .ce-social .ce-social-follow svg{display:none}
+}
+@media (max-width:719px){
+  .ce-social-top .ce-social-follow:last-child:nth-child(2n+1),
+  .ce-social-footer .ce-social-follow:last-child:nth-child(2n){grid-column:1/-1}
+  .ce-social-top:has(.ce-social-visits[hidden]) .ce-social-follow:last-child{grid-column:auto}
+  .ce-social-top:has(.ce-social-visits[hidden]) .ce-social-follow:last-child:nth-child(2n){grid-column:1/-1}
 }

@@ -5,7 +5,8 @@
   // To add another link, copy an entry and paste it into this list.
   var socialLinks = [
     { name: "Facebook", label: "Follow on Facebook", url: "https://www.facebook.com/share/1DrhNTsUHN/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow on Facebook (2)", url: "https://www.facebook.com/share/1EAVwfFmNR/?mibextid=wwXIfr" }
+    { name: "Facebook", label: "Follow on Facebook (2)", url: "https://www.facebook.com/share/1EAVwfFmNR/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow Damien Stuckey", url: "https://www.facebook.com/share/1DNf6MRmoE/?mibextid=wwXIfr" }
   ];
 
   var API = "https://abacus.jasoncameron.dev/";
