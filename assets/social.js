@@ -9,6 +9,7 @@
     { name: "Facebook", label: "Shop 3 5's Custom Toys & Accessories", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1Q7Bae7By8/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow 3 5's Futuristic Innovative Technologies", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1AX8cKrHKf/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow 3 5 Celebrity Spotlight News", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1Fu1R1KVQW/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow 3 5's The Collection", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1FnuzVBogx/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Damien Stuckey", url: "https://www.facebook.com/share/1DNf6MRmoE/?mibextid=wwXIfr" }
   ];
 
