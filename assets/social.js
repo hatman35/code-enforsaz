@@ -4,7 +4,7 @@
   // Social links: edit labels here or add entries. Changes appear at the top and in the footer.
   // To add another link, copy an entry and paste it into this list.
   var socialLinks = [
-    { name: "Facebook", label: "Follow 3 5 Ent (18+)", url: "https://www.facebook.com/share/1DrhNTsUHN/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow 3 5 Ent (18+)", note: "18+ only: harsh language and adult topics.", url: "https://www.facebook.com/share/1DrhNTsUHN/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Shop 3 5's Spectacular Customs", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1EAVwfFmNR/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Damien Stuckey", url: "https://www.facebook.com/share/1DNf6MRmoE/?mibextid=wwXIfr" }
   ];
@@ -215,7 +215,17 @@
       }
       link.appendChild(el("span", "", social.label));
       link.setAttribute("aria-label", social.label + " (opens in a new tab)");
-      row.appendChild(link);
+      if (social.note) {
+        var group = el("div", "ce-social-noted");
+        var note = el("span", "ce-social-warning", social.note);
+        note.id = "ce-social-warning-" + (footer ? "footer" : "top") + "-" + socialLinks.indexOf(social);
+        link.setAttribute("aria-describedby", note.id);
+        group.appendChild(link);
+        group.appendChild(note);
+        row.appendChild(group);
+      } else {
+        row.appendChild(link);
+      }
     });
 
     area.notice = el("p", "ce-social-notice", "Couldn't save your like right now. Please try again.");

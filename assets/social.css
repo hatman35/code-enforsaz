@@ -2,7 +2,7 @@
 .ce-social{position:relative;width:100%;margin:0 auto;color:var(--ink);text-align:center}
 .ce-social-top{margin:0 auto 22px;padding-bottom:18px;border-bottom:1px solid rgba(47,140,255,.20)}
 .ce-social-footer{margin:18px auto}
-.ce-social-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px}
+.ce-social-row{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:center;gap:10px}
 .ce-social .ce-social-pill{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;max-width:100%;margin:0;padding:8px 16px;border:1px solid rgba(124,196,255,.38);border-radius:999px;background:rgba(13,16,25,.86);color:var(--ink);font:inherit;font-size:15px;font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:border-color .15s,box-shadow .15s,background .15s;font-variant-numeric:tabular-nums}
 .ce-social [hidden]{display:none!important}
 .ce-social svg{display:block;width:20px;height:20px;flex:0 0 auto;fill:currentColor}
@@ -41,4 +41,12 @@ button.ce-social-like[aria-disabled="true"]{cursor:default}
   /* Long labels, such as the shop link, get their own full-width row on phones. */
   .ce-social .ce-social-wide{grid-column:1/-1;order:1}
   .ce-social .ce-social-wide svg{display:block}
+}
+.ce-social-noted{display:flex;flex-direction:column;align-items:stretch;gap:6px;max-width:100%;min-width:0}
+.ce-social .ce-social-warning{display:block;align-self:center;box-sizing:border-box;max-width:100%;padding:3px 10px;border:1px solid rgba(242,194,0,.38);border-radius:10px;background:rgba(30,25,10,.88);color:#f5d76e;font-size:12px;font-weight:600;line-height:1.35;text-align:center}
+@media (max-width:719px){
+  .ce-social-row{align-items:start}
+  .ce-social-noted{grid-column:1/-1}
+  .ce-social .ce-social-warning{align-self:center;padding:4px 10px;font-size:12.5px}
+  .ce-social-row:has(.ce-social-noted) > .ce-social-follow{grid-column:1/-1}
 }
