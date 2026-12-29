@@ -6,6 +6,7 @@
   var socialLinks = [
     { name: "Facebook", label: "Follow 3 5 Ent (18+)", note: "18+ only: harsh language and adult topics.", url: "https://www.facebook.com/share/1DrhNTsUHN/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Shop 3 5's Spectacular Customs", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1EAVwfFmNR/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Shop 3 5's Custom Toys & Accessories", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1Q7Bae7By8/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Damien Stuckey", url: "https://www.facebook.com/share/1DNf6MRmoE/?mibextid=wwXIfr" }
   ];
 
