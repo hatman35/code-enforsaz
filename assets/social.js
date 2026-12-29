@@ -3,27 +3,28 @@
 
   // Social links: edit labels here or add entries. Changes appear at the top and in the footer.
   // To add another link, copy an entry and paste it into this list.
+  // Optional pic: path to the small round picture shown inside the button.
   var socialLinks = [
-    { name: "Facebook", label: "Follow 3 5 Ent (18+)", note: "18+ only: harsh language and adult topics.", url: "https://www.facebook.com/share/1DrhNTsUHN/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Shop 3 5's Spectacular Customs", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1EAVwfFmNR/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Shop 3 5's Custom Toys & Accessories", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1Q7Bae7By8/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow 3 5's Futuristic Innovative Technologies", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1AX8cKrHKf/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow 3 5 Celebrity Spotlight News", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1Fu1R1KVQW/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow 3 5's The Collection", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1FnuzVBogx/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow 3 5's Animal & Nature Appreciation", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1CvNQuWZZ7/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow 3 5 EATS", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1G7DzvKmqg/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow 3 5's Health & Beauty", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1JQc3xHfg8/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Join the 3 5 Support Group (18+)", note: "18+ only: cannabis content, inspirational posts and support for others.", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1EJ7CuyWJk/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow Damien Stuckey", url: "https://www.facebook.com/share/1DNf6MRmoE/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow Stephanie Taylor Stuckey", url: "https://www.facebook.com/share/1ESDaLwA7j/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow Dee Stuckey", url: "https://www.facebook.com/share/1MKrkqSRQy/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow Kev Stone", note: "Silver", url: "https://www.facebook.com/share/19FJ45tJXZ/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow Kimberly Armstrong", note: "Female Green", url: "https://www.facebook.com/share/1MmDLqAqqK/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow Brad Looberman", note: "White · The White Knight", url: "https://www.facebook.com/share/1CLAsQDASm/?mibextid=wwXIfr" },
-    { name: "TikTok", label: "3 5 Ent on TikTok", url: "https://www.tiktok.com/@3.5.ent" },
-    { name: "TikTok", label: "Black the Hatman on TikTok Pro", url: "https://pro.tiktok.com/t/ZP9mkroRKh489-CmZMw/" },
-    { name: "YouTube", label: "Black the Hatman on YouTube", url: "https://www.youtube.com/@blackthehatman35" },
-    { name: "Instagram", label: "Black the Hatman on Instagram", url: "https://www.instagram.com/35blackthehatman/" }
+    { name: "Facebook", label: "Follow 3 5 Ent (18+)", pic: "assets/emblem-cutout.png", note: "18+ only: harsh language and adult topics.", url: "https://www.facebook.com/share/1DrhNTsUHN/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Shop 3 5's Spectacular Customs", pic: "assets/emblem-cutout.png", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1EAVwfFmNR/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Shop 3 5's Custom Toys & Accessories", pic: "assets/emblem-cutout.png", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1Q7Bae7By8/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow 3 5's Futuristic Innovative Technologies", pic: "assets/emblem-cutout.png", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1AX8cKrHKf/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow 3 5 Celebrity Spotlight News", pic: "assets/emblem-cutout.png", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1Fu1R1KVQW/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow 3 5's The Collection", pic: "assets/emblem-cutout.png", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1FnuzVBogx/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow 3 5's Animal & Nature Appreciation", pic: "assets/emblem-cutout.png", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1CvNQuWZZ7/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow 3 5 EATS", pic: "assets/emblem-cutout.png", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1G7DzvKmqg/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow 3 5's Health & Beauty", pic: "assets/emblem-cutout.png", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1JQc3xHfg8/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Join the 3 5 Support Group (18+)", pic: "assets/emblem-cutout.png", note: "18+ only: cannabis content, inspirational posts and support for others.", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1EJ7CuyWJk/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow Damien Stuckey", pic: "assets/roster/m13.jpg", url: "https://www.facebook.com/share/1DNf6MRmoE/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow Stephanie Taylor Stuckey", pic: "assets/roster/f1.jpg", url: "https://www.facebook.com/share/1ESDaLwA7j/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow Dee Stuckey", pic: "assets/roster/m12.jpg", url: "https://www.facebook.com/share/1MKrkqSRQy/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow Kev Stone", pic: "assets/roster/m18.jpg", note: "Silver", url: "https://www.facebook.com/share/19FJ45tJXZ/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow Kimberly Armstrong", pic: "assets/roster/f6.jpg", note: "Female Green", url: "https://www.facebook.com/share/1MmDLqAqqK/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow Brad Looberman", pic: "assets/roster/m17.jpg", note: "White · The White Knight", url: "https://www.facebook.com/share/1CLAsQDASm/?mibextid=wwXIfr" },
+    { name: "TikTok", label: "3 5 Ent on TikTok", pic: "assets/emblem-cutout.png", url: "https://www.tiktok.com/@3.5.ent" },
+    { name: "TikTok", label: "Black the Hatman on TikTok Pro", pic: "assets/emblem-cutout.png", url: "https://pro.tiktok.com/t/ZP9mkroRKh489-CmZMw/" },
+    { name: "YouTube", label: "Black the Hatman on YouTube", pic: "assets/emblem-cutout.png", url: "https://www.youtube.com/@blackthehatman35" },
+    { name: "Instagram", label: "Black the Hatman on Instagram", pic: "assets/emblem-cutout.png", url: "https://www.instagram.com/35blackthehatman/" }
   ];
 
   var API = "https://abacus.jasoncameron.dev/";
@@ -236,7 +237,19 @@
       } else if (social.name === "Instagram") {
         link.appendChild(icon("M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"));
       }
-      link.appendChild(el("span", "", social.label));
+      var label = el("span", "", social.label);
+      if (social.pic) {
+        var pic = document.createElement("img");
+        pic.className = "ce-social-pic" + (/^assets\/emblem(?:-cutout)?\.png$/.test(social.pic) ? " ce-social-pic-emblem" : "");
+        pic.src = social.pic;
+        pic.alt = "";
+        pic.setAttribute("aria-hidden", "true");
+        pic.width = 26;
+        pic.height = 26;
+        pic.loading = "lazy";
+        link.appendChild(pic);
+      }
+      link.appendChild(label);
       link.setAttribute("aria-label", social.label + " (opens in a new tab)");
       if (social.note) {
         var group = el("div", "ce-social-noted");

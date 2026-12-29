@@ -30,7 +30,7 @@ Look: obsidian black with electric-blue cracks and blue, purple and green energy
 Type: system sans stack (no external fonts allowed); heavy wide headings for a cinematic title feel.
 Interactions: sticky section nav, tap-to-open lightbox on every picture, playable episodes, Pick a Color team picker.
 -->
-<link rel="stylesheet" href="assets/social.css?v=4">
+<link rel="stylesheet" href="assets/social.css?v=5">
 </head>
 <body>
 <a class="skip" href="#world">Skip to the story</a>
@@ -316,7 +316,7 @@ Interactions: sticky section nav, tap-to-open lightbox on every picture, playabl
       <article class="member"><p class="member-team">Black Team · Timeline trio</p><h4>Black / Damien (Present, Older &amp; Younger)</h4><p>Present: Bald, goatee, black leather 3 5 tactical jacket + proton pack (also black suit with wrist “CODE RED” display and glowing red eyes triggered by anger when Stephanie gets kidnapped). Older: Long white hair, grey beard, “BLACK” cap or black 3 5 knight armor with “BLACK THE HAT” helmet. Younger: Cornrow braids, 3 5 jumpsuit or all-black. Present Damien is 47, fully bald, wears all black, stays serious, and comes from Dimension 3 5. He is Black the Hatman.</p></article>
       <article class="member"><p class="member-team">Black Team · Queen</p><h4>Satrina</h4><p>Stephanie’s older sister by one year (almost her twin except for her black hair), Damien’s best friend forever, and the only other member of the two-person Black Team—made a Queen on the spot for picking Black. She has the same face as Stephanie, with black curly/afro hair, and is Queen Satrina of the Black Team.</p></article>
       <article class="member member-ry"><p class="member-team">Reds &amp; Yellows · 2 roles in 1</p><h4>Stephanie (Red / Yella)</h4><p>First female holding two roles as one person; real-world form, Older Stephanie (cream shirt, black skirt, gloves, studded yellow tiger-face purse), and glossy yellow armored “3 5” form (brown wavy hair &amp; lightning-charged blonde pigtails). Shifts into a yellow tiger or tigress (human-like with tail/fur, or tiger face with mini skirt). She has long wavy brown hair, and is also a life-size yellow action figure with yellow hair and the 3 5 symbol on the chest. Her watch can change her looks. Her 3 5 birthmark on her lower back glows when she’s agitated.</p></article>
-      <article class="member"><p class="member-team">Accidental new Keeper</p><h4>Destinee</h4><p>Glasses, long dark curls, 3 5 jumpsuit, glowing diamond “3 5” padlock-and-key necklace. Shifts into a red tiger from a Dollar Tree candle, flashes a glowing 3 5 chest emblem, and becomes the new Keeper when proton streams collide with Yella’s powers. She always wears glasses in every form.</p></article>
+      <article class="member"><p class="member-team">Accidental new Keeper</p><h4>Destinee "Glasses"</h4><p>Glasses, long dark curls, 3 5 jumpsuit, glowing diamond “3 5” padlock-and-key necklace. Shifts into a red tiger from a Dollar Tree candle, flashes a glowing 3 5 chest emblem, and becomes the new Keeper when proton streams collide with Yella’s powers. She always wears glasses in every form.</p></article>
       <article class="member member-villain"><p class="member-team">Antagonist</p><h4>Gravelock</h4><p>Muscular dark-purple/black rocky build, cracked stone head with vertical orange eyes and jagged grin, purple smoke aura, crackling green lightning veins, neon-green keyhole chest lock, spiked iron wrist shackles with broken chains. Also seen with a stone tombstone mask and amber eyes.</p></article>
     </div>
 
@@ -984,6 +984,26 @@ body.lb-open{overflow:hidden}
 .dot-platinum{background:radial-gradient(circle at 35% 30%,#ffffff,#c5ccd6 45%,#8e99a8 76%)}
 .dot-orange{background:radial-gradient(circle at 35% 30%,#ffc27a,#e06a12 70%)}
 .dot-onyx{background:radial-gradient(circle at 35% 30%,#6d7380,#12141a 70%);border:1px solid #8b93a3}
+
+/* Thumbnails in the Pick a Color member lists */
+#teamMembers .team-member{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;align-items:center;padding:12px}
+#teamMembers .member-body{min-width:0;overflow-wrap:anywhere}
+#teamMembers .member-body h4{margin:0;line-height:1.3}
+#teamMembers .member-body h4 + p{margin-top:8px}
+#teamMembers .team-member:has(.member-body h4 + p){align-items:start}
+#teamMembers .member-thumb,#teamMembers .member-thumb-space{width:48px;height:48px}
+#teamMembers .member-thumb{display:block;flex:none;overflow:hidden;border:2px solid var(--line);border-radius:12px;background:#030407}
+#teamMembers .member-thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+#teamMembers .member-thumb:focus-visible{outline:3px solid var(--blue2);outline-offset:2px}
+
+@media (max-width:719px){
+  #teamMembers .team-member{row-gap:8px}
+  #teamMembers .member-body{display:contents}
+  #teamMembers .member-body h4{grid-column:2;grid-row:1;align-self:center}
+  #teamMembers .team-member > .member-thumb,#teamMembers .team-member > .member-thumb-space{grid-column:1;grid-row:1}
+  #teamMembers .member-body h4 + p{grid-column:1/-1;grid-row:2;margin-top:0}
+}
+
 </style>
 
 <script>
@@ -1004,8 +1024,8 @@ body.lb-open{overflow:hidden}
     black: {
       teamName: "The Black Team · 2 members: Black & Queen Satrina",
       members: [
-        { name: "Black (Black the Hatman): Damien’s color and name, leading a squad of two.", detail: "Black / Damien (Present, Older & Younger). Present: Bald, goatee, black leather 3 5 tactical jacket + proton pack (also black suit with wrist “CODE RED” display and glowing red eyes triggered by anger when Stephanie gets kidnapped). Older: Long white hair, grey beard, “BLACK” cap or black 3 5 knight armor with “BLACK THE HAT” helmet. Younger: Cornrow braids, 3 5 jumpsuit or all-black. Present Damien is 47, fully bald, wears all black, stays serious, and comes from Dimension 3 5." },
-        { name: "Satrina (Queen): Stephanie’s older sister by one year—almost her twin except for her black hair—and Damien’s best friend forever.", detail: "The only other member of the two-person Black Team—made a Queen on the spot for picking Black. She has the same face as Stephanie, with black curly/afro hair, and is Queen Satrina of the Black Team." }
+        { name: "Black (Black the Hatman): Damien’s color and name, leading a squad of two.", pic: "m13", detail: "Black / Damien (Present, Older & Younger). Present: Bald, goatee, black leather 3 5 tactical jacket + proton pack (also black suit with wrist “CODE RED” display and glowing red eyes triggered by anger when Stephanie gets kidnapped). Older: Long white hair, grey beard, “BLACK” cap or black 3 5 knight armor with “BLACK THE HAT” helmet. Younger: Cornrow braids, 3 5 jumpsuit or all-black. Present Damien is 47, fully bald, wears all black, stays serious, and comes from Dimension 3 5." },
+        { name: "Satrina (Queen): Stephanie’s older sister by one year—almost her twin except for her black hair—and Damien’s best friend forever.", pic: "f7", detail: "The only other member of the two-person Black Team—made a Queen on the spot for picking Black. She has the same face as Stephanie, with black curly/afro hair, and is Queen Satrina of the Black Team." }
       ],
       lore: [
         "Every 3 5 member’s name is based on a color. 3 5 technically started as an all-male team, though over the years Damien feels he made the right call expanding it—99% of his real-world friends are women.",
@@ -1018,13 +1038,13 @@ body.lb-open{overflow:hidden}
     reds: {
       teamName: "Reds & Yellows: Stephanie’s 2 roles in 1 person",
       members: [
-        { name: "Stephanie (Red / Yella)", detail: "Red: rude, confident, self-centered. First female holding two roles as one person; real-world form, Older Stephanie (cream shirt, black skirt, gloves, studded yellow tiger-face purse), and glossy yellow armored “3 5” form (brown wavy hair & lightning-charged blonde pigtails). Shifts into a yellow tiger or tigress (human-like with tail/fur, or tiger face with mini skirt). She has long wavy brown hair, and is also a life-size yellow action figure with yellow hair and the 3 5 symbol on the chest. Her watch can change her looks. Her 3 5 birthmark on her lower back glows when she’s agitated." },
+        { name: "Stephanie (Red / Yella)", pic: "f29", detail: "Red: rude, confident, self-centered. First female holding two roles as one person; real-world form, Older Stephanie (cream shirt, black skirt, gloves, studded yellow tiger-face purse), and glossy yellow armored “3 5” form (brown wavy hair & lightning-charged blonde pigtails). Shifts into a yellow tiger or tigress (human-like with tail/fur, or tiger face with mini skirt). She has long wavy brown hair, and is also a life-size yellow action figure with yellow hair and the 3 5 symbol on the chest. Her watch can change her looks. Her 3 5 birthmark on her lower back glows when she’s agitated." },
         { name: "Red", detail: "" },
         { name: "Redd", detail: "" },
         { name: "Infa Red", detail: "" },
         { name: "Red Sessboy", detail: "" },
         { name: "Lady Red", detail: "" },
-        { name: "Red and Blue", detail: "" }
+        { name: "Red and Blue", pic: "f28", detail: "" }
       ],
       lore: [
         "Damien was upset she didn’t pick Black—she chose Yellow (and also turns Red), from Damien’s nicknames reflecting those tones (“yellowbone” / “redbone”).",
@@ -1036,7 +1056,7 @@ body.lb-open{overflow:hidden}
     yellows: {
       teamName: "Reds & Yellows: Stephanie’s 2 roles in 1 person",
       members: [
-        { name: "Stephanie (Red / Yella)", detail: "Yella: caring, loving, warm, funny—yet dangerous when she feels played with. First female holding two roles as one person; real-world form, Older Stephanie (cream shirt, black skirt, gloves, studded yellow tiger-face purse), and glossy yellow armored “3 5” form (brown wavy hair & lightning-charged blonde pigtails). Shifts into a yellow tiger or tigress (human-like with tail/fur, or tiger face with mini skirt). She has long wavy brown hair, and is also a life-size yellow action figure with yellow hair and the 3 5 symbol on the chest. Her watch can change her looks. Her 3 5 birthmark on her lower back glows when she’s agitated." }
+        { name: "Stephanie (Red / Yella)", pic: "f1", detail: "Yella: caring, loving, warm, funny—yet dangerous when she feels played with. First female holding two roles as one person; real-world form, Older Stephanie (cream shirt, black skirt, gloves, studded yellow tiger-face purse), and glossy yellow armored “3 5” form (brown wavy hair & lightning-charged blonde pigtails). Shifts into a yellow tiger or tigress (human-like with tail/fur, or tiger face with mini skirt). She has long wavy brown hair, and is also a life-size yellow action figure with yellow hair and the 3 5 symbol on the chest. Her watch can change her looks. Her 3 5 birthmark on her lower back glows when she’s agitated." }
       ],
       lore: [
         "Damien was upset she didn’t pick Black—she chose Yellow (and also turns Red), from Damien’s nicknames reflecting those tones (“yellowbone” / “redbone”).",
@@ -1048,10 +1068,10 @@ body.lb-open{overflow:hidden}
     blues: {
       teamName: "Blues",
       members: [
-        { name: "Blue (male)", detail: "" },
+        { name: "Blue (male)", pic: "f2", detail: "" },
         { name: "Blue (female)", detail: "" },
-        { name: "Blue Clear Water", detail: "Blue Clear Water is the newly added third Queen of 3 5 and, in real life, the mother of Damien's son Ja'Damien the Arctic Soldier." },
-        { name: "Blue Ciroc", detail: "" },
+        { name: "Blue Clear Water", pic: "f4", detail: "Blue Clear Water is the newly added third Queen of 3 5 and, in real life, the mother of Damien's son Ja'Damien the Arctic Soldier." },
+        { name: "Blue Ciroc", pic: "f5", detail: "" },
         { name: "Blue Remy", detail: "" },
         { name: "Blue Hennessy", detail: "" }
       ],
@@ -1061,10 +1081,10 @@ body.lb-open{overflow:hidden}
     greens: {
       teamName: "Greens",
       members: [
-        { name: "Green (male)", detail: "" },
+        { name: "Green (male)", pic: "f3", detail: "" },
         { name: "Green (female)", detail: "" },
         { name: "Green Grizzle", detail: "" },
-        { name: "Kim", detail: "Kim is a cousin of Stephanie and Purple Cola." }
+        { name: "Kim", pic: "f6", detail: "Kim is a cousin of Stephanie and Purple Cola." }
       ],
       lore: [],
       pics: []
@@ -1072,8 +1092,8 @@ body.lb-open{overflow:hidden}
     silver: {
       teamName: "Team leaders: Silver and Copper",
       members: [
-        { name: "Silver", detail: "my team leaders regardless of Copper being a Decepticon." },
-        { name: "Copper", detail: "my team leaders regardless of Copper being a Decepticon." }
+        { name: "Silver", pic: "m18", detail: "my team leaders regardless of Copper being a Decepticon." },
+        { name: "Copper", pic: "m19", detail: "my team leaders regardless of Copper being a Decepticon." }
       ],
       lore: [],
       pics: []
@@ -1081,8 +1101,8 @@ body.lb-open{overflow:hidden}
     copper: {
       teamName: "Team leaders: Silver and Copper",
       members: [
-        { name: "Silver", detail: "my team leaders regardless of Copper being a Decepticon." },
-        { name: "Copper", detail: "my team leaders regardless of Copper being a Decepticon." }
+        { name: "Silver", pic: "m18", detail: "my team leaders regardless of Copper being a Decepticon." },
+        { name: "Copper", pic: "m19", detail: "my team leaders regardless of Copper being a Decepticon." }
       ],
       lore: [],
       pics: []
@@ -1090,8 +1110,8 @@ body.lb-open{overflow:hidden}
     purples: {
       teamName: "Purples (4)",
       members: [
-        { name: "Purple Cola", detail: "Stephanie's other cousin." },
-        { name: "Purple Hennessy", detail: "" },
+        { name: "Purple Cola", pic: "f21", detail: "Stephanie's other cousin." },
+        { name: "Purple Hennessy", pic: "f22", detail: "" },
         { name: "Purple Lightning", detail: "" },
         { name: "Purple Tequila", detail: "" }
       ],
@@ -1100,13 +1120,13 @@ body.lb-open{overflow:hidden}
     },
     pink: {
       teamName: "Pink",
-      members: [ { name: "Pink", detail: "" } ],
+      members: [ { name: "Pink", pic: "f10", detail: "" } ],
       lore: [],
       pics: []
     },
     white: {
       teamName: "White",
-      members: [ { name: "White", detail: "" } ],
+      members: [ { name: "White", pic: "m17", detail: "" } ],
       lore: [],
       pics: []
     },
@@ -1136,19 +1156,19 @@ body.lb-open{overflow:hidden}
     },
     "black-gold": {
       teamName: "Black and Gold",
-      members: [ { name: "Black and Gold", detail: "" } ],
+      members: [ { name: "Black and Gold", pic: "m5", detail: "" } ],
       lore: ["Black controls the black portion of their colors."],
       pics: []
     },
     "rainbow-glow-kitty": {
       teamName: "Rainbow Glow Kitty",
-      members: [ { name: "Rainbow Glow Kitty", detail: "" } ],
+      members: [ { name: "Rainbow Glow Kitty", pic: "f15", detail: "" } ],
       lore: [],
       pics: []
     },
     rainbow: {
       teamName: "Rainbow",
-      members: [ { name: "Rainbow", detail: "" } ],
+      members: [ { name: "Rainbow", pic: "f12", detail: "" } ],
       lore: [],
       pics: []
     }
@@ -1169,7 +1189,7 @@ body.lb-open{overflow:hidden}
     reds: [
       { name: "Stephanie, aka Queen Pookie aka Queen Yella", note: "Head of the Reds and the Yellows.", pic: "f29", alts: [], head: true },
       { name: "Red Carolyn", note: "", pic: "f11", alts: [] },
-      { name: "Destinee", note: "", pic: "destinee", alts: [], link: { href: "https://www.facebook.com/share/1FsyydRBBG/?mibextid=wwXIfr", label: "Destinee on Facebook" } },
+      { name: 'Destinee "Glasses"', note: "", pic: "destinee", alts: [], link: { href: "https://www.facebook.com/share/1FsyydRBBG/?mibextid=wwXIfr", label: "Destinee on Facebook" } },
       { name: "Red and Blue Hypnotic", note: "", pic: "f28", alts: ["f30"], link: { href: "https://www.facebook.com/share/1Fg7WMeZz7/?mibextid=wwXIfr", label: "Red and Blue Hypnotic on Facebook" } }
     ],
     blues: [
@@ -1223,9 +1243,9 @@ body.lb-open{overflow:hidden}
     ]
   };
 
-  TEAMS.platinum = { teamName: "Platinum", members: [ { name: "Platinum, aka General", detail: "In memory." } ], lore: [], pics: [] };
-  TEAMS.orange = { teamName: "Orange", members: [ { name: "Mandarin Orange", detail: "" } ], lore: [], pics: [] };
-  TEAMS.onyx = { teamName: "Onyx", members: [ { name: "Onyx", detail: "" } ], lore: [], pics: [] };
+  TEAMS.platinum = { teamName: "Platinum", members: [ { name: "Platinum, aka General", pic: "m20", detail: "In memory." } ], lore: [], pics: [] };
+  TEAMS.orange = { teamName: "Orange", members: [ { name: "Mandarin Orange", pic: "f18", detail: "" } ], lore: [], pics: [] };
+  TEAMS.onyx = { teamName: "Onyx", members: [ { name: "Onyx", pic: "f16", detail: "" } ], lore: [], pics: [] };
 
   function zoomPic(src, alt) {
     var btn = el("button", "zoom");
@@ -1286,9 +1306,23 @@ body.lb-open{overflow:hidden}
     var mem = document.getElementById("teamMembers");
     mem.innerHTML = "";
     t.members.forEach(function (m) {
-      var a = el("article", "member" + (key === "black" ? "" : " member-ry"));
-      a.appendChild(el("h4", null, m.name));
-      if (m.detail) a.appendChild(el("p", null, m.detail));
+      var a = el("article", "member team-member" + (key === "black" ? "" : " member-ry"));
+      if (m.pic) {
+        var thumb = zoomPic(fig(m.pic), m.name);
+        thumb.classList.add("member-thumb");
+        thumb.setAttribute("aria-label", "Open picture of " + m.name + " full size");
+        thumb.querySelector("img").width = 48;
+        thumb.querySelector("img").height = 48;
+        a.appendChild(thumb);
+      } else {
+        var spacer = el("span", "member-thumb-space");
+        spacer.setAttribute("aria-hidden", "true");
+        a.appendChild(spacer);
+      }
+      var body = el("div", "member-body");
+      body.appendChild(el("h4", null, m.name));
+      if (m.detail) body.appendChild(el("p", null, m.detail));
+      a.appendChild(body);
       mem.appendChild(a);
     });
     var lore = document.getElementById("teamLore");
@@ -1442,6 +1476,6 @@ body.lb-open{overflow:hidden}
   });
 })();
 </script>
-<script src="assets/social.js?v=4" defer></script>
+<script src="assets/social.js?v=5" defer></script>
 </body>
 </html>

@@ -50,3 +50,15 @@ button.ce-social-like[aria-disabled="true"]{cursor:default}
   .ce-social .ce-social-warning{align-self:center;padding:4px 10px;font-size:12.5px}
   .ce-social-row:has(.ce-social-noted) > .ce-social-follow{grid-column:1/-1}
 }
+
+/* Small pictures inside social Follow buttons */
+.ce-social .ce-social-follow img.ce-social-pic{display:block;box-sizing:border-box;flex:0 0 26px;width:26px;height:26px;max-width:none;margin:0;padding:0;object-fit:cover;object-position:top;border-radius:50%;border:1px solid rgba(255,255,255,.65);background:#080b12}
+.ce-social .ce-social-follow img.ce-social-pic-emblem{object-fit:contain;object-position:center;padding:2px}
+.ce-social .ce-social-follow > span{min-width:0}
+@media (max-width:719px){
+  /* Give the picture room; full-width phone buttons retain their platform icon. */
+  .ce-social .ce-social-follow:has(.ce-social-pic):not(.ce-social-wide) svg{display:none}
+  .ce-social-row:has(.ce-social-noted) .ce-social-follow:has(.ce-social-pic) svg{display:block}
+  .ce-social .ce-social-noted > .ce-social-wide{order:0}
+  .ce-social .ce-social-follow:has(.ce-social-pic){justify-content:flex-start;text-align:left;padding-left:9px;padding-right:9px}
+}
