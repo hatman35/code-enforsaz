@@ -384,6 +384,9 @@ Interactions: sticky section nav, tap-to-open lightbox on every picture, playabl
         <p class="caption">Black controls the black portion of their colors.</p>
       </div>
       <button class="swatch" role="tab" id="tab-rainbow-glow-kitty" aria-controls="teamPanel" aria-selected="false" data-color="rainbow-glow-kitty" type="button" tabindex="-1"><span class="dot dot-rainbow"></span><span>Rainbow Glow Kitty</span></button>
+      <button class="swatch" role="tab" id="tab-platinum" aria-controls="teamPanel" aria-selected="false" data-color="platinum" type="button" tabindex="-1"><span class="dot dot-platinum"></span><span>Platinum</span></button>
+      <button class="swatch" role="tab" id="tab-orange" aria-controls="teamPanel" aria-selected="false" data-color="orange" type="button" tabindex="-1"><span class="dot dot-orange"></span><span>Orange</span></button>
+      <button class="swatch" role="tab" id="tab-onyx" aria-controls="teamPanel" aria-selected="false" data-color="onyx" type="button" tabindex="-1"><span class="dot dot-onyx"></span><span>Onyx</span></button>
       <button class="swatch" role="tab" id="tab-rainbow" aria-controls="teamPanel" aria-selected="false" data-color="rainbow" type="button" tabindex="-1"><span class="dot dot-rainbow"></span><span>Rainbow</span></button>
     </div>
     <div class="team-panel" id="teamPanel" role="tabpanel" aria-labelledby="tab-black" data-team="black">
@@ -392,6 +395,7 @@ Interactions: sticky section nav, tap-to-open lightbox on every picture, playabl
         <article class="member"><h4>Black (Black the Hatman): Damien’s color and name, leading a squad of two.</h4><p>Black / Damien (Present, Older &amp; Younger). Present: Bald, goatee, black leather 3 5 tactical jacket + proton pack (also black suit with wrist “CODE RED” display and glowing red eyes triggered by anger when Stephanie gets kidnapped). Older: Long white hair, grey beard, “BLACK” cap or black 3 5 knight armor with “BLACK THE HAT” helmet. Younger: Cornrow braids, 3 5 jumpsuit or all-black. Present Damien is 47, fully bald, wears all black, stays serious, and comes from Dimension 3 5.</p></article>
         <article class="member"><h4>Satrina (Queen): Stephanie’s older sister by one year—almost her twin except for her black hair—and Damien’s best friend forever.</h4><p>The only other member of the two-person Black Team—made a Queen on the spot for picking Black. She has the same face as Stephanie, with black curly/afro hair, and is Queen Satrina of the Black Team.</p></article>
       </div>
+      <div class="figure-cards" id="teamFigures"></div>
       <div id="teamLore" class="team-lore">
         <p>Every 3 5 member’s name is based on a color. 3 5 technically started as an all-male team, though over the years Damien feels he made the right call expanding it—99% of his real-world friends are women.</p>
         <p>Because she picked Black, Damien instantly made her a Queen, breaking his own rule against skipping ranks without effort.</p>
@@ -505,6 +509,18 @@ Interactions: sticky section nav, tap-to-open lightbox on every picture, playabl
         <p class="ep-detail">Created when going back in time erased Stephanie's stalker. Since Black created the situation, the Decepticon is the bad version of him, just like Black Hulk. When he openly switches to Decepticon mode, he's ready to destroy something, tear something up, eliminate or erase. His skateboard is part of him.</p>
         <figure class="pic pic-portrait"><button class="zoom" type="button" data-full="assets/poster-decepticon-mode.jpg" aria-label="Open picture full size"><img loading="lazy" src="assets/poster-decepticon-mode.jpg" alt="Decepticon Mode with the stylized 3 5 chest emblem, a Decepticon symbol belt buckle, and his skateboard." width="784" height="1168"></button><figcaption>Decepticon Mode. His skateboard is part of him.</figcaption></figure>
       </article>
+      <article class="episode alt-mode">
+        <p class="ep-num">Alt Mode 14</p>
+        <h3>Ultra Magnus</h3>
+        <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-alt-ultra-magnus.jpg" aria-label="Ultra Magnus alt mode preview." style="aspect-ratio:720/1280"><source src="video/alt-ultra-magnus.mp4" type="video/mp4"></video></div>
+      </article>
+      <article class="episode alt-mode">
+        <p class="ep-num">Alt Mode 15</p>
+        <h3>Black Prime</h3>
+        <div class="video-frame"><video controls playsinline preload="metadata" poster="assets/poster-alt-black-prime.jpg" aria-label="Black Prime alt mode preview." style="aspect-ratio:720/1280"><source src="video/alt-black-prime.mp4" type="video/mp4"></video></div>
+        <p class="ep-detail">Black Optimus Prime truck vehicle mode.</p>
+      </article>
+
     </div>
   </div>
 </section>
@@ -947,6 +963,22 @@ body.lb-open{overflow:hidden}
   .alt-modes{grid-template-columns:repeat(3,1fr)}
   .hero{padding-top:64px}
 }
+
+/* FIGURE ROSTER CARDS */
+.figure-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin:18px 0 8px}
+.figure-cards:empty{display:none}
+.figure-card{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.figure-card .zoom{background:#030407;display:flex;align-items:center;justify-content:center;min-height:180px}
+.figure-card .zoom img{width:100%;height:auto;display:block}
+.figure-card h4{margin:10px 12px 2px;font-size:16px;line-height:1.3}
+.figure-card .figure-note{margin:0 12px 8px;color:#d3daea;font-size:13px;line-height:1.4}
+.figure-card .figure-memory{margin:0 12px 10px;color:#e8d7a8;font-size:13px;font-style:italic}
+.figure-alts{display:flex;flex-wrap:wrap;gap:6px;padding:0 10px 10px;margin-top:auto}
+.figure-alts .zoom{width:52px;min-height:0;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.figure-alts .zoom img{width:52px;height:72px;object-fit:cover;object-position:top}
+.dot-platinum{background:radial-gradient(circle at 35% 30%,#ffffff,#c5ccd6 45%,#8e99a8 76%)}
+.dot-orange{background:radial-gradient(circle at 35% 30%,#ffc27a,#e06a12 70%)}
+.dot-onyx{background:radial-gradient(circle at 35% 30%,#6d7380,#12141a 70%);border:1px solid #8b93a3}
 </style>
 
 <script>
@@ -1117,6 +1149,109 @@ body.lb-open{overflow:hidden}
     }
   };
 
+
+  /* ---------- Figure roster cards inside each color panel ---------- */
+  function fig(id) { return "assets/roster/" + id + ".jpg"; }
+  var FIGURES = {
+    black: [
+      { name: "Damien (Black)", note: "Parent of all the color reps.", pic: "m13", alts: ["m1","m2","m3","m4","m9","m10","m11","m12","m21"] },
+      { name: "Satrina (Shadow Hennessy)", note: "", pic: "f7", alts: ["f8","f9"] },
+      { name: "Ja'Damien the Arctic Soldier", note: "", pic: "m6", alts: ["m7","m8"] }
+    ],
+    yellows: [
+      { name: "Stephanie, aka Queen Pookie aka Queen Yella", note: "Head of the Yellows and the Reds.", pic: "f1", alts: ["f17","f20","f23","f29","m16"], head: true }
+    ],
+    reds: [
+      { name: "Stephanie, aka Queen Pookie aka Queen Yella", note: "Head of the Reds and the Yellows.", pic: "f29", alts: [], head: true },
+      { name: "Red Carolyn", note: "", pic: "f11", alts: [] },
+      { name: "Red and Blue", note: "", pic: "f28", alts: ["f30"] }
+    ],
+    blues: [
+      { name: "Blue", note: "One of the original male colors.", pic: "f2", alts: [] },
+      { name: "Blue Clear Water", note: "Queen of 3 5 and mother of his son Ja'Damien.", pic: "f4", alts: [] },
+      { name: "Blue Ciroc", note: "", pic: "f5", alts: [] },
+      { name: "Blue Strawberry", note: "", pic: "f25", alts: ["f26","f27"] }
+    ],
+    greens: [
+      { name: "Mark, aka Green", note: "", pic: "f3", alts: [] },
+      { name: "Green, aka Kim", note: "", pic: "f6", alts: [] },
+      { name: "Stephanie & Kim", note: "", pic: "f24", alts: [] }
+    ],
+    silver: [
+      { name: "Silver", note: "Team leader.", pic: "m18", alts: [] },
+      { name: "Lady Silver", note: "", pic: "f19", alts: [] }
+    ],
+    copper: [
+      { name: "Copper", note: "Team leader, a Decepticon.", pic: "m19", alts: [] }
+    ],
+    purples: [
+      { name: "Purple Cola", note: "Stephanie's cousin.", pic: "f21", alts: [] },
+      { name: "Purple Hennessy", note: "", pic: "f22", alts: [] }
+    ],
+    pink: [
+      { name: "Leah, aka Pink", note: "The original Pink.", pic: "f10", alts: [] }
+    ],
+    white: [
+      { name: "White", note: "", pic: "m17", alts: [] }
+    ],
+    "black-gold": [
+      { name: "Black and Gold", note: "", pic: "m5", alts: [] }
+    ],
+    "rainbow-glow-kitty": [
+      { name: "Rainbow Glow Kitty", note: "", pic: "f15", alts: ["f13","f14"] }
+    ],
+    rainbow: [
+      { name: "Rainbow", note: "", pic: "f12", alts: [] }
+    ],
+    platinum: [
+      { name: "Platinum, aka General", note: "", pic: "m20", alts: [], memory: "In memory" }
+    ],
+    orange: [
+      { name: "Mandarin Orange", note: "", pic: "f18", alts: [] }
+    ],
+    onyx: [
+      { name: "Onyx", note: "", pic: "f16", alts: [] }
+    ]
+  };
+
+  TEAMS.platinum = { teamName: "Platinum", members: [ { name: "Platinum, aka General", detail: "In memory." } ], lore: [], pics: [] };
+  TEAMS.orange = { teamName: "Orange", members: [ { name: "Mandarin Orange", detail: "" } ], lore: [], pics: [] };
+  TEAMS.onyx = { teamName: "Onyx", members: [ { name: "Onyx", detail: "" } ], lore: [], pics: [] };
+
+  function zoomPic(src, alt) {
+    var btn = el("button", "zoom");
+    btn.type = "button";
+    btn.setAttribute("data-full", src);
+    btn.setAttribute("aria-label", "Open picture full size");
+    var img = el("img");
+    img.loading = "lazy";
+    img.src = src;
+    img.alt = alt;
+    btn.appendChild(img);
+    return btn;
+  }
+
+  function renderFigures(key) {
+    var box = document.getElementById("teamFigures");
+    if (!box) return;
+    box.innerHTML = "";
+    (FIGURES[key] || []).forEach(function (m) {
+      var card = el("article", "figure-card");
+      card.appendChild(zoomPic(fig(m.pic), m.name));
+      card.appendChild(el("h4", null, m.name));
+      if (m.note) card.appendChild(el("p", "figure-note", m.note));
+      if (m.memory) card.appendChild(el("p", "figure-memory", m.memory));
+      if (m.alts && m.alts.length) {
+        var alts = el("div", "figure-alts");
+        m.alts.forEach(function (id, i) {
+          alts.appendChild(zoomPic(fig(id), m.name + " alt " + (i + 1)));
+        });
+        card.appendChild(alts);
+      }
+      box.appendChild(card);
+    });
+  }
+
   var panel = document.getElementById("teamPanel");
   var tabs = Array.prototype.slice.call(document.querySelectorAll(".swatch"));
 
@@ -1162,6 +1297,7 @@ body.lb-open{overflow:hidden}
       pics.appendChild(fig);
     });
     }
+    renderFigures(key);
     var altLink = document.getElementById("teamAltLink");
     if (altLink) altLink.hidden = (key !== "black");
     var kidLink = document.getElementById("teamKidStephanieLink");
