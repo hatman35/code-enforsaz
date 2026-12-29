@@ -16,7 +16,8 @@
     { name: "Facebook", label: "Join the 3 5 Support Group (18+)", note: "18+ only: cannabis content, inspirational posts and support for others.", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1EJ7CuyWJk/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Damien Stuckey", url: "https://www.facebook.com/share/1DNf6MRmoE/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Stephanie Taylor Stuckey", url: "https://www.facebook.com/share/1ESDaLwA7j/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow Dee Stuckey", url: "https://www.facebook.com/share/1MKrkqSRQy/?mibextid=wwXIfr" }
+    { name: "Facebook", label: "Follow Dee Stuckey", url: "https://www.facebook.com/share/1MKrkqSRQy/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow Kev", url: "https://www.facebook.com/share/19FJ45tJXZ/?mibextid=wwXIfr" }
   ];
 
   var API = "https://abacus.jasoncameron.dev/";
