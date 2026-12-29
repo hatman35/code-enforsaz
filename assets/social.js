@@ -1,0 +1,285 @@
+(function () {
+  "use strict";
+
+  // Social links: edit labels here or add entries. Changes appear at the top and in the footer.
+  // To add another link, copy an entry and paste it into this list.
+  var socialLinks = [
+    { name: "Facebook", label: "Follow on Facebook", url: "https://www.facebook.com/share/1DrhNTsUHN/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow on Facebook (2)", url: "https://www.facebook.com/share/1EAVwfFmNR/?mibextid=wwXIfr" }
+  ];
+
+  var API = "https://abacus.jasoncameron.dev/";
+  var NS = "hatman35-code-enforsaz";
+  var VISIT_KEY = NS + "-visited";
+  var LIKE_KEY = NS + "-liked";
+  var memory = {};
+  var visits = null;
+  var likes = null;
+  var liked = false;
+  var likePending = false;
+  var likeVersion = 0;
+  var areas = [];
+  var SVG = "http://www.w3.org/2000/svg";
+
+  function getStore(type, key) {
+    try {
+      var value = window[type].getItem(key);
+      if (value !== null) return value;
+    } catch (e) {}
+    return memory[type + ":" + key] || null;
+  }
+
+  function setStore(type, key, value) {
+    memory[type + ":" + key] = value;
+    try { window[type].setItem(key, value); } catch (e) {}
+  }
+
+  function request(action, key) {
+    var controller = window.AbortController ? new AbortController() : null;
+    var timer;
+    var timeout = new Promise(function (_, reject) {
+      timer = setTimeout(function () {
+        if (controller) controller.abort();
+        reject(new Error("Counter request timed out"));
+      }, 8000);
+    });
+    var pending = Promise.resolve().then(function () {
+      var options = { cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer" };
+      if (controller) options.signal = controller.signal;
+      return fetch(API + action + "/" + NS + "/" + key, options);
+    }).then(function (response) {
+      if (action === "get" && response.status === 404) {
+        return response.json().then(function (data) {
+          if (data && data.error === "Key not found") return 0;
+          throw new Error("Counter unavailable");
+        });
+      }
+      if (!response.ok) throw new Error("Counter unavailable");
+      return response.json().then(function (data) {
+        if (!data || typeof data.value !== "number" || !isFinite(data.value) || data.value < 0) {
+          throw new Error("Invalid counter response");
+        }
+        return data.value;
+      });
+    });
+    return Promise.race([pending, timeout]).then(function (value) {
+      clearTimeout(timer);
+      return value;
+    }, function (error) {
+      clearTimeout(timer);
+      throw error;
+    });
+  }
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  function icon(path) {
+    var svg = document.createElementNS(SVG, "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("focusable", "false");
+    var p = document.createElementNS(SVG, "path");
+    p.setAttribute("d", path);
+    svg.appendChild(p);
+    return svg;
+  }
+
+  function showCount(node, value) {
+    node.hidden = value === null;
+    node.textContent = value === null ? "" : value.toLocaleString();
+  }
+
+  function render() {
+    areas.forEach(function (area) {
+      if (area.visits) {
+        area.visits.hidden = visits === null;
+        showCount(area.visitCount, visits);
+        area.visitLabel.textContent = visits === 1 ? "visit" : "visits";
+      }
+      area.like.setAttribute("aria-pressed", liked ? "true" : "false");
+      area.like.setAttribute("aria-disabled", liked || likePending ? "true" : "false");
+      area.like.classList.toggle("ce-social-is-liked", liked);
+      area.likeLabel.textContent = liked ? "Liked" : "Like";
+      showCount(area.likeCount, likes);
+      area.like.setAttribute("aria-label",
+        (liked ? "You liked this page" : "Like this page") +
+        (likes === null ? "" : ", " + likes.toLocaleString() + (likes === 1 ? " like" : " likes")));
+      area.like.title = liked ? "You've already liked this page" : "Like this page";
+    });
+  }
+
+  function animate(button) {
+    var heart = button.querySelector("svg");
+    heart.classList.remove("ce-social-pop");
+    void heart.getBoundingClientRect();
+    heart.classList.add("ce-social-pop");
+  }
+
+  function addLike(area) {
+    if (getStore("localStorage", LIKE_KEY) === "1") liked = true;
+    if (liked || likePending) {
+      render();
+      return;
+    }
+    likePending = true;
+    likeVersion++;
+    animate(area.like);
+    render();
+
+    var send = function () {
+      if (getStore("localStorage", LIKE_KEY) === "1") {
+        liked = true;
+        return;
+      }
+      return request("hit", "likes").then(function (value) {
+        liked = true;
+        likes = value;
+        setStore("localStorage", LIKE_KEY, "1");
+        area.status.textContent = "Thanks for liking this page.";
+      });
+    };
+    var task;
+    try {
+      task = navigator.locks && navigator.locks.request
+        ? navigator.locks.request(LIKE_KEY, send)
+        : Promise.resolve().then(send);
+    } catch (e) {
+      task = Promise.resolve().then(send);
+    }
+    Promise.resolve(task).catch(function () {
+      likes = null;
+      area.status.textContent = "";
+      showLikeNotice(area);
+    }).then(function () {
+      likeVersion++;
+      likePending = false;
+      render();
+    });
+  }
+
+  var noticeTimer;
+  function showLikeNotice(area) {
+    areas.forEach(function (a) { a.notice.hidden = true; });
+    clearTimeout(noticeTimer);
+    area.notice.hidden = false;
+    area.status.textContent = area.notice.textContent;
+    noticeTimer = setTimeout(function () { area.notice.hidden = true; }, 5000);
+  }
+
+  function build(footer) {
+    var section = el("div", "ce-social " + (footer ? "ce-social-footer" : "ce-social-top"));
+    section.setAttribute("role", "group");
+    section.setAttribute("aria-label", footer ? "Like and follow" : "Visits, likes and follow");
+    var row = el("div", "ce-social-row");
+    section.appendChild(row);
+    var area = { section: section };
+
+    if (!footer) {
+      area.visits = el("span", "ce-social-pill ce-social-visits");
+      area.visits.appendChild(icon("M12 5c-5.5 0-9.5 5.2-10.7 7 1.2 1.8 5.2 7 10.7 7s9.5-5.2 10.7-7C21.5 10.2 17.5 5 12 5zm0 11.5A4.5 4.5 0 1 1 12 7.5a4.5 4.5 0 0 1 0 9zm0-7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"));
+      area.visitCount = el("strong");
+      area.visitLabel = el("span", "", "visits");
+      area.visits.appendChild(area.visitCount);
+      area.visits.appendChild(area.visitLabel);
+      area.visits.hidden = true;
+      row.appendChild(area.visits);
+    }
+
+    area.like = el("button", "ce-social-pill ce-social-like");
+    area.like.type = "button";
+    area.like.appendChild(icon("M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"));
+    area.likeLabel = el("span", "", "Like");
+    area.likeCount = el("span", "ce-social-like-count");
+    area.like.appendChild(area.likeLabel);
+    area.like.appendChild(area.likeCount);
+    area.like.addEventListener("click", function (event) { addLike(area); });
+    area.like.querySelector("svg").addEventListener("animationend", function () {
+      this.classList.remove("ce-social-pop");
+    });
+    row.appendChild(area.like);
+
+    socialLinks.forEach(function (social) {
+      var link = el("a", "ce-social-pill ce-social-follow");
+      link.href = social.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      if (social.name === "Facebook") {
+        link.appendChild(icon("M24 12a12 12 0 1 0-13.88 11.85v-8.38H7.08V12h3.04V9.36c0-3 1.79-4.67 4.53-4.67 1.31 0 2.68.24 2.68.24v2.95h-1.5c-1.49 0-1.96.93-1.96 1.87V12h3.33l-.53 3.47h-2.8v8.38A12 12 0 0 0 24 12z"));
+      }
+      link.appendChild(el("span", "", social.label));
+      link.setAttribute("aria-label", social.label + " (opens in a new tab)");
+      row.appendChild(link);
+    });
+
+    area.notice = el("p", "ce-social-notice", "Couldn't save your like right now. Please try again.");
+    area.notice.setAttribute("aria-hidden", "true");
+    area.notice.hidden = true;
+    section.appendChild(area.notice);
+    area.status = el("span", "ce-social-sr");
+    area.status.setAttribute("role", "status");
+    section.appendChild(area.status);
+    areas.push(area);
+    return section;
+  }
+
+  function init() {
+    var hero = document.querySelector("header.hero .hero-inner");
+    var footer = document.querySelector("footer.footer");
+    if (hero) hero.insertBefore(build(false), hero.firstChild);
+    if (footer) {
+      var back = footer.querySelector(".totop");
+      footer.insertBefore(build(true), back || null);
+    }
+    liked = getStore("localStorage", LIKE_KEY) === "1";
+    render();
+
+    var counted = getStore("sessionStorage", VISIT_KEY) === "1";
+    if (!counted) setStore("sessionStorage", VISIT_KEY, "1");
+    request(counted ? "get" : "hit", "visits").then(function (value) {
+      visits = value;
+      render();
+    }, function () {
+      visits = null;
+      render();
+    });
+
+    var initialVersion = likeVersion;
+    request("get", "likes").then(function (value) {
+      if (initialVersion === likeVersion) likes = value;
+      render();
+    }, function () {
+      if (initialVersion === likeVersion) likes = null;
+      render();
+    });
+
+    window.addEventListener("storage", function (event) {
+      if (event.key === LIKE_KEY || event.key === null) {
+        try {
+          liked = window.localStorage.getItem(LIKE_KEY) === "1";
+        } catch (e) {}
+        delete memory["localStorage:" + LIKE_KEY];
+        if (liked) {
+          var version = likeVersion;
+          request("get", "likes").then(function (value) {
+            if (version === likeVersion && !likePending) likes = value;
+            render();
+          }, function () {});
+        }
+        render();
+      }
+    });
+  }
+
+  try {
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", init);
+    } else {
+      init();
+    }
+  } catch (e) {}
+})();
