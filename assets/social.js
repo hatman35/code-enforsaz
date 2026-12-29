@@ -11,6 +11,7 @@
     { name: "Facebook", label: "Follow 3 5 Celebrity Spotlight News", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1Fu1R1KVQW/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow 3 5's The Collection", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1FnuzVBogx/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow 3 5's Animal & Nature Appreciation", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1CvNQuWZZ7/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow 3 5 EATS", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1G7DzvKmqg/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Damien Stuckey", url: "https://www.facebook.com/share/1DNf6MRmoE/?mibextid=wwXIfr" }
   ];
 
