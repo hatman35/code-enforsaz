@@ -17,7 +17,7 @@
     { name: "Facebook", label: "Join the 3 5 Support Group (18+)", pic: "assets/emblem-cutout.png", note: "18+ only: cannabis content, inspirational posts and support for others.", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1EJ7CuyWJk/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Damien Stuckey", pic: "assets/roster/m13.jpg", url: "https://www.facebook.com/share/1DNf6MRmoE/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Stephanie Taylor Stuckey", pic: "assets/roster/f1.jpg", url: "https://www.facebook.com/share/1ESDaLwA7j/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow Dee Stuckey", pic: "assets/roster/m12.jpg", url: "https://www.facebook.com/share/1MKrkqSRQy/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow Dee Stuckey", pic: "assets/roster/m22.jpg", url: "https://www.facebook.com/share/1MKrkqSRQy/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Kev Stone", pic: "assets/roster/m18.jpg", note: "Silver", url: "https://www.facebook.com/share/19FJ45tJXZ/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Kimberly Armstrong", pic: "assets/roster/f6.jpg", note: "Female Green", url: "https://www.facebook.com/share/1MmDLqAqqK/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Brad Looberman", pic: "assets/roster/m17.jpg", note: "White · The White Knight", url: "https://www.facebook.com/share/1CLAsQDASm/?mibextid=wwXIfr" },
