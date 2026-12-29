@@ -4,8 +4,8 @@
   // Social links: edit labels here or add entries. Changes appear at the top and in the footer.
   // To add another link, copy an entry and paste it into this list.
   var socialLinks = [
-    { name: "Facebook", label: "Follow on Facebook", url: "https://www.facebook.com/share/1DrhNTsUHN/?mibextid=wwXIfr" },
-    { name: "Facebook", label: "Follow on Facebook (2)", url: "https://www.facebook.com/share/1EAVwfFmNR/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Follow 3 5 Ent (18+)", url: "https://www.facebook.com/share/1DrhNTsUHN/?mibextid=wwXIfr" },
+    { name: "Facebook", label: "Shop 3 5's Spectacular Customs", fullWidthOnMobile: true, url: "https://www.facebook.com/share/1EAVwfFmNR/?mibextid=wwXIfr" },
     { name: "Facebook", label: "Follow Damien Stuckey", url: "https://www.facebook.com/share/1DNf6MRmoE/?mibextid=wwXIfr" }
   ];
 
@@ -207,6 +207,7 @@
     socialLinks.forEach(function (social) {
       var link = el("a", "ce-social-pill ce-social-follow");
       link.href = social.url;
+      if (social.fullWidthOnMobile) link.classList.add("ce-social-wide");
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       if (social.name === "Facebook") {

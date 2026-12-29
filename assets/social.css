@@ -37,8 +37,8 @@ button.ce-social-like[aria-disabled="true"]{cursor:default}
   .ce-social .ce-social-follow svg{display:none}
 }
 @media (max-width:719px){
-  .ce-social-top .ce-social-follow:last-child:nth-child(2n+1),
-  .ce-social-footer .ce-social-follow:last-child:nth-child(2n){grid-column:1/-1}
-  .ce-social-top:has(.ce-social-visits[hidden]) .ce-social-follow:last-child{grid-column:auto}
-  .ce-social-top:has(.ce-social-visits[hidden]) .ce-social-follow:last-child:nth-child(2n){grid-column:1/-1}
+  .ce-social .ce-social-follow{grid-column:auto}
+  /* Long labels, such as the shop link, get their own full-width row on phones. */
+  .ce-social .ce-social-wide{grid-column:1/-1;order:1}
+  .ce-social .ce-social-wide svg{display:block}
 }
